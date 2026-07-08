@@ -1,0 +1,11 @@
+rank,display_feature,semantic_category,xgboost,lightgbm,average_importance
+1,Average incoming transactions per day (normal),Temporal activity,0.0586854442954063,0.0689665280287228,0.06382598616206456
+2,Average incoming transactions per day (all aggregate),Temporal activity,0.0491703674197196,0.0505723983624396,0.0498713828910796
+3,Time from first to last transaction (all aggregate),Temporal activity,0.050944797694683,0.0427659954288233,0.04685539656175315
+4,Maximum received amount (all aggregate),Financial amount,0.0339828692376613,0.0399037206436813,0.0369432949406713
+5,Average time between incoming transactions (all aggregate),Temporal activity,0.0364412106573581,0.0301672530806604,0.03330423186900925
+6,Unique incoming address ratio (normal),Address interaction,0.0315595753490924,0.0345166765949193,0.03303812597200585
+7,Normal sent amount / all transferred amount,Amount-type ratio,0.0326153896749019,0.0244893012721295,0.0285523454735157
+8,Average time between incoming transactions (normal),Temporal activity,0.0232071429491043,0.0331898020351621,0.028198472492133198
+9,Minimum received amount (normal),Financial amount,0.0288290735334157,0.0245331333793656,0.026681103456390652
+10,Incoming transaction count (normal),Transaction activity and direction,0.0191102940589189,0.0307826527871476,0.02494647342303325

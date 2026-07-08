@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Saturation analysis across moderate and high transaction budgets.}
+\label{tab:resource_saturation}
+\begin{tabular}{llrrrrrll}
+\toprule
+Model & Operator & ASR gain 20--50 & ASR gain 50--100 & Tx increase 50--100 & Addr increase 50--100 & ETH increase 50--100 & Saturated & Marginal-return intervals \\
+\midrule
+LightGBM & incoming & 0.005 & 0.012 & 0.804 & 0.000 & 9.780 & False &  \\
+LightGBM & outgoing & 0.035 & -0.037 & 0.251 & 0.000 & 28.925 & True &  \\
+LightGBM & diversification & 0.031 & -0.002 & 0.007 & -0.358 & 6.774e-21 & True &  \\
+LightGBM & value & 0.016 & 0.034 & 2.550 & 0.000 & 141.257 & False & 10->20;20->50 \\
+LightGBM & combined [effectiveness\_guided] & 0.028 & 0.013 & 3.004 & 0.045 & 173.528 & True &  \\
+XGBoost & incoming & 0.023 & 0.014 & 0.955 & 0.000 & 11.837 & False &  \\
+XGBoost & outgoing & 0.029 & -0.024 & 0.211 & 0.000 & 27.982 & True &  \\
+XGBoost & diversification & 0.021 & -0.022 & 0.038 & -0.329 & 3.782e-20 & True & 20->50 \\
+XGBoost & value & 0.010 & 0.034 & 2.471 & 0.000 & 136.325 & False & 20->50 \\
+XGBoost & combined [effectiveness\_guided] & 0.014 & 0.011 & 3.047 & 0.024 & 179.199 & False & 20->50 \\
+\bottomrule
+\end{tabular}
+\end{table*}

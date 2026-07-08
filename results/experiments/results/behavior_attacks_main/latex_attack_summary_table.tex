@@ -1,0 +1,76 @@
+\begin{tabular}{llllrrrrrrrr}
+\toprule
+Model & Operator & Strategy & Budget & Test Phish. & Eligible & Cond. ASR & Global ASR & Adv. Recall & Avg. Added Tx & Avg. Aux Addr & Avg. Value (ETH) \\
+\midrule
+xgboost & O1 incoming & benign\_sampling & 1 & 1296 & 1190 & 0.154 & 0.141 & 0.846 & 1.00 & 1.00 & 11.8131 \\
+xgboost & O1 incoming & benign\_sampling & 2 & 1296 & 1190 & 0.180 & 0.165 & 0.820 & 1.55 & 1.00 & 17.9025 \\
+xgboost & O1 incoming & benign\_sampling & 5 & 1296 & 1190 & 0.239 & 0.220 & 0.761 & 2.56 & 1.00 & 30.431 \\
+xgboost & O1 incoming & benign\_sampling & 10 & 1296 & 1190 & 0.259 & 0.238 & 0.741 & 3.48 & 1.00 & 46.4103 \\
+xgboost & O1 incoming & benign\_sampling & 20 & 1296 & 1190 & 0.265 & 0.243 & 0.735 & 4.88 & 1.00 & 61.6104 \\
+xgboost & O1 incoming & benign\_sampling & 50 & 1296 & 1190 & 0.287 & 0.264 & 0.713 & 6.59 & 1.00 & 73.75 \\
+xgboost & O1 incoming & benign\_sampling & 100 & 1296 & 1190 & 0.302 & 0.277 & 0.698 & 7.55 & 1.00 & 85.5871 \\
+xgboost & O2 outgoing & benign\_sampling & 1 & 1296 & 1190 & 0.316 & 0.290 & 0.684 & 1.00 & 1.00 & 60.8941 \\
+xgboost & O2 outgoing & benign\_sampling & 2 & 1296 & 1190 & 0.402 & 0.369 & 0.598 & 1.70 & 1.00 & 123.392 \\
+xgboost & O2 outgoing & benign\_sampling & 5 & 1296 & 1190 & 0.481 & 0.441 & 0.519 & 3.15 & 1.00 & 218.238 \\
+xgboost & O2 outgoing & benign\_sampling & 10 & 1296 & 1190 & 0.497 & 0.456 & 0.503 & 4.63 & 1.00 & 312.08 \\
+xgboost & O2 outgoing & benign\_sampling & 20 & 1296 & 1190 & 0.516 & 0.474 & 0.484 & 6.38 & 1.00 & 429.833 \\
+xgboost & O2 outgoing & benign\_sampling & 50 & 1296 & 1190 & 0.545 & 0.500 & 0.455 & 9.27 & 1.00 & 622.487 \\
+xgboost & O2 outgoing & benign\_sampling & 100 & 1296 & 1190 & 0.520 & 0.478 & 0.480 & 9.48 & 1.00 & 650.469 \\
+xgboost & O3 diversification & benign\_sampling & 1 & 1296 & 1190 & 0.086 & 0.079 & 0.914 & 1.00 & 1.00 & 1e-18 \\
+xgboost & O3 diversification & benign\_sampling & 2 & 1296 & 1190 & 0.254 & 0.233 & 0.746 & 2.00 & 1.77 & 2e-18 \\
+xgboost & O3 diversification & benign\_sampling & 5 & 1296 & 1190 & 0.260 & 0.238 & 0.740 & 4.30 & 2.89 & 4.30084e-18 \\
+xgboost & O3 diversification & benign\_sampling & 10 & 1296 & 1190 & 0.337 & 0.309 & 0.663 & 6.84 & 3.55 & 6.83782e-18 \\
+xgboost & O3 diversification & benign\_sampling & 20 & 1296 & 1190 & 0.429 & 0.394 & 0.571 & 10.34 & 3.60 & 1.03353e-17 \\
+xgboost & O3 diversification & benign\_sampling & 50 & 1296 & 1190 & 0.450 & 0.413 & 0.550 & 15.51 & 4.01 & 1.55118e-17 \\
+xgboost & O3 diversification & benign\_sampling & 100 & 1296 & 1190 & 0.428 & 0.393 & 0.572 & 15.55 & 3.68 & 1.55496e-17 \\
+xgboost & O4 value & benign\_sampling & 1 & 1296 & 1190 & 0.086 & 0.079 & 0.914 & 1.00 & 1.00 & 1e-18 \\
+xgboost & O4 value & benign\_sampling & 2 & 1296 & 1190 & 0.260 & 0.238 & 0.740 & 2.00 & 1.00 & 2e-18 \\
+xgboost & O4 value & benign\_sampling & 5 & 1296 & 1190 & 0.381 & 0.350 & 0.619 & 4.27 & 1.00 & 227.104 \\
+xgboost & O4 value & benign\_sampling & 10 & 1296 & 1190 & 0.496 & 0.455 & 0.504 & 6.89 & 1.00 & 362.809 \\
+xgboost & O4 value & benign\_sampling & 20 & 1296 & 1190 & 0.524 & 0.481 & 0.476 & 10.34 & 1.00 & 544.388 \\
+xgboost & O4 value & benign\_sampling & 50 & 1296 & 1190 & 0.534 & 0.491 & 0.466 & 15.27 & 1.00 & 819.577 \\
+xgboost & O4 value & benign\_sampling & 100 & 1296 & 1190 & 0.569 & 0.522 & 0.431 & 17.74 & 1.00 & 955.902 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 1 & 1296 & 1190 & 0.086 & 0.079 & 0.914 & 1.00 & 1.00 & 1e-18 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 2 & 1296 & 1190 & 0.396 & 0.363 & 0.604 & 2.00 & 1.76 & 2e-18 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 5 & 1296 & 1190 & 0.273 & 0.251 & 0.727 & 4.28 & 2.84 & 228.364 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 10 & 1296 & 1190 & 0.436 & 0.400 & 0.564 & 6.86 & 3.52 & 398.078 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 20 & 1296 & 1190 & 0.505 & 0.464 & 0.495 & 9.89 & 3.61 & 553.49 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 50 & 1296 & 1190 & 0.519 & 0.477 & 0.481 & 15.13 & 3.79 & 860.134 \\
+xgboost & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 100 & 1296 & 1190 & 0.530 & 0.487 & 0.470 & 18.18 & 3.82 & 1039.33 \\
+lightgbm & O1 incoming & benign\_sampling & 1 & 1296 & 1181 & 0.210 & 0.191 & 0.790 & 1.00 & 1.00 & 11.8744 \\
+lightgbm & O1 incoming & benign\_sampling & 2 & 1296 & 1181 & 0.246 & 0.224 & 0.754 & 1.55 & 1.00 & 17.6489 \\
+lightgbm & O1 incoming & benign\_sampling & 5 & 1296 & 1181 & 0.314 & 0.286 & 0.686 & 2.57 & 1.00 & 30.627 \\
+lightgbm & O1 incoming & benign\_sampling & 10 & 1296 & 1181 & 0.339 & 0.309 & 0.661 & 3.50 & 1.00 & 46.0133 \\
+lightgbm & O1 incoming & benign\_sampling & 20 & 1296 & 1181 & 0.351 & 0.319 & 0.649 & 4.87 & 1.00 & 61.4233 \\
+lightgbm & O1 incoming & benign\_sampling & 50 & 1296 & 1181 & 0.356 & 0.324 & 0.644 & 6.66 & 1.00 & 74.6531 \\
+lightgbm & O1 incoming & benign\_sampling & 100 & 1296 & 1181 & 0.367 & 0.335 & 0.633 & 7.47 & 1.00 & 84.4329 \\
+lightgbm & O2 outgoing & benign\_sampling & 1 & 1296 & 1181 & 0.395 & 0.360 & 0.605 & 1.00 & 1.00 & 60.557 \\
+lightgbm & O2 outgoing & benign\_sampling & 2 & 1296 & 1181 & 0.438 & 0.399 & 0.562 & 1.70 & 1.00 & 123.426 \\
+lightgbm & O2 outgoing & benign\_sampling & 5 & 1296 & 1181 & 0.495 & 0.451 & 0.505 & 3.15 & 1.00 & 218.182 \\
+lightgbm & O2 outgoing & benign\_sampling & 10 & 1296 & 1181 & 0.532 & 0.485 & 0.468 & 4.63 & 1.00 & 312.025 \\
+lightgbm & O2 outgoing & benign\_sampling & 20 & 1296 & 1181 & 0.540 & 0.492 & 0.460 & 6.40 & 1.00 & 430.527 \\
+lightgbm & O2 outgoing & benign\_sampling & 50 & 1296 & 1181 & 0.575 & 0.524 & 0.425 & 9.24 & 1.00 & 622.478 \\
+lightgbm & O2 outgoing & benign\_sampling & 100 & 1296 & 1181 & 0.538 & 0.490 & 0.462 & 9.49 & 1.00 & 651.403 \\
+lightgbm & O3 diversification & benign\_sampling & 1 & 1296 & 1181 & 0.163 & 0.148 & 0.837 & 1.00 & 1.00 & 1e-18 \\
+lightgbm & O3 diversification & benign\_sampling & 2 & 1296 & 1181 & 0.323 & 0.295 & 0.677 & 2.00 & 1.77 & 2e-18 \\
+lightgbm & O3 diversification & benign\_sampling & 5 & 1296 & 1181 & 0.368 & 0.336 & 0.632 & 4.30 & 2.88 & 4.30144e-18 \\
+lightgbm & O3 diversification & benign\_sampling & 10 & 1296 & 1181 & 0.399 & 0.363 & 0.601 & 6.85 & 3.56 & 6.85182e-18 \\
+lightgbm & O3 diversification & benign\_sampling & 20 & 1296 & 1181 & 0.470 & 0.428 & 0.530 & 10.36 & 3.63 & 1.0359e-17 \\
+lightgbm & O3 diversification & benign\_sampling & 50 & 1296 & 1181 & 0.501 & 0.457 & 0.499 & 15.57 & 4.03 & 1.55699e-17 \\
+lightgbm & O3 diversification & benign\_sampling & 100 & 1296 & 1181 & 0.500 & 0.455 & 0.500 & 15.58 & 3.67 & 1.55766e-17 \\
+lightgbm & O4 value & benign\_sampling & 1 & 1296 & 1181 & 0.163 & 0.148 & 0.837 & 1.00 & 1.00 & 1e-18 \\
+lightgbm & O4 value & benign\_sampling & 2 & 1296 & 1181 & 0.327 & 0.298 & 0.673 & 2.00 & 1.00 & 2e-18 \\
+lightgbm & O4 value & benign\_sampling & 5 & 1296 & 1181 & 0.489 & 0.446 & 0.511 & 4.27 & 1.00 & 227.208 \\
+lightgbm & O4 value & benign\_sampling & 10 & 1296 & 1181 & 0.544 & 0.495 & 0.456 & 6.90 & 1.00 & 362.725 \\
+lightgbm & O4 value & benign\_sampling & 20 & 1296 & 1181 & 0.569 & 0.519 & 0.431 & 10.35 & 1.00 & 545.577 \\
+lightgbm & O4 value & benign\_sampling & 50 & 1296 & 1181 & 0.585 & 0.533 & 0.415 & 15.28 & 1.00 & 820.134 \\
+lightgbm & O4 value & benign\_sampling & 100 & 1296 & 1181 & 0.619 & 0.564 & 0.381 & 17.83 & 1.00 & 961.391 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 1 & 1296 & 1181 & 0.163 & 0.148 & 0.837 & 1.00 & 1.00 & 1e-18 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 2 & 1296 & 1181 & 0.405 & 0.369 & 0.595 & 2.00 & 1.76 & 2e-18 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 5 & 1296 & 1181 & 0.372 & 0.339 & 0.628 & 4.29 & 2.85 & 229.695 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 10 & 1296 & 1181 & 0.483 & 0.441 & 0.517 & 6.89 & 3.52 & 400.779 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 20 & 1296 & 1181 & 0.527 & 0.480 & 0.473 & 9.90 & 3.63 & 553.017 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 50 & 1296 & 1181 & 0.555 & 0.505 & 0.445 & 15.22 & 3.78 & 867.185 \\
+lightgbm & O1+O2+O3+O4 combined (effectiveness\_guided) & benign\_sampling & 100 & 1296 & 1181 & 0.567 & 0.517 & 0.433 & 18.22 & 3.83 & 1040.71 \\
+\bottomrule
+\end{tabular}

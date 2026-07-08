@@ -1,0 +1,133 @@
+{
+  "source_split": "train",
+  "source_label": "benign (0)",
+  "transaction_scope": "normal transactions only",
+  "amount_unit": "wei",
+  "timestamp_unit": "unix_seconds",
+  "observation_timestamp": 1781971200,
+  "benign_training_accounts": 4777,
+  "normal_history_files_found": 4777,
+  "metrics": {
+    "incoming_transaction_count": {
+      "count": 4777,
+      "mean": 37.573372409462,
+      "median": 2.0,
+      "q05": 1.0,
+      "q25": 1.0,
+      "q75": 7.0,
+      "q95": 87.0,
+      "min": 0.0,
+      "max": 10000.0
+    },
+    "outgoing_transaction_count": {
+      "count": 4777,
+      "mean": 42.736654804270465,
+      "median": 3.0,
+      "q05": 0.0,
+      "q25": 1.0,
+      "q75": 11.0,
+      "q95": 93.0,
+      "min": 0.0,
+      "max": 9710.0
+    },
+    "unique_incoming_addresses": {
+      "count": 4777,
+      "mean": 10.231526062382247,
+      "median": 1.0,
+      "q05": 1.0,
+      "q25": 1.0,
+      "q75": 3.0,
+      "q95": 20.0,
+      "min": 0.0,
+      "max": 4853.0
+    },
+    "unique_outgoing_addresses": {
+      "count": 4777,
+      "mean": 9.457190705463681,
+      "median": 2.0,
+      "q05": 0.0,
+      "q25": 1.0,
+      "q75": 5.0,
+      "q95": 29.0,
+      "min": 0.0,
+      "max": 1509.0
+    },
+    "incoming_interarrival_seconds": {
+      "count": 174833,
+      "mean": 931071.8083485384,
+      "median": 5708.0,
+      "q05": 0.0,
+      "q25": 131.0,
+      "q75": 88010.0,
+      "q95": 1553011.3999999969,
+      "min": 0.0,
+      "max": 305951616.0
+    },
+    "outgoing_interarrival_seconds": {
+      "count": 199771,
+      "mean": 1139038.785814758,
+      "median": 1188.0,
+      "q05": 0.0,
+      "q25": 114.0,
+      "q75": 80035.5,
+      "q95": 2652762.0,
+      "min": 0.0,
+      "max": 255644946.0
+    },
+    "normal_transaction_interarrival_seconds": {
+      "count": 378263,
+      "mean": 719924.6132875803,
+      "median": 1335.0,
+      "q05": 0.0,
+      "q25": 108.0,
+      "q75": 62677.5,
+      "q95": 1168305.4999999816,
+      "min": 0.0,
+      "max": 305951616.0
+    },
+    "received_transaction_value_wei": {
+      "count": 179488,
+      "mean": 1.5325445853306113e+20,
+      "median": 2.011561203126845e+17,
+      "q05": 0.0,
+      "q25": 1199916020247131.5,
+      "q75": 2.99937e+18,
+      "q95": 2.004884464434996e+20,
+      "min": 0.0,
+      "max": 2e+23
+    },
+    "sent_transaction_value_wei": {
+      "count": 204153,
+      "mean": 1.5688369387437772e+20,
+      "median": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 1e+18,
+      "q95": 2.8809858356109672e+20,
+      "min": 0.0,
+      "max": 4e+23
+    },
+    "total_transferred_value_wei": {
+      "count": 4777,
+      "mean": 1.2462971113401315e+22,
+      "median": 1.7027249e+18,
+      "q05": 0.0,
+      "q25": 1.0314412938821874e+16,
+      "q75": 4.273017770599999e+19,
+      "q95": 1.4453914009085556e+22,
+      "min": 0.0,
+      "max": 1.4865990738796264e+25
+    },
+    "account_activity_span_seconds": {
+      "count": 4777,
+      "mean": 57006666.10759891,
+      "median": 17422370.0,
+      "q05": 17.0,
+      "q25": 56107.0,
+      "q75": 85302031.0,
+      "q95": 240662220.6,
+      "min": 0.0,
+      "max": 337722328.0
+    }
+  }
+}

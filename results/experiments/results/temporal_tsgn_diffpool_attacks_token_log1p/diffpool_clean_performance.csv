@@ -1,0 +1,2 @@
+model,detector,evaluated_test_samples,accuracy,macro_precision,macro_recall,macro_f1,benign_precision,benign_recall,benign_f1,phishing_precision,phishing_recall,phishing_f1,roc_auc,confusion_tn,confusion_fp,confusion_fn,confusion_tp,debug_subset
+inductive_star_temporal_tsgn_diffpool,Inductive star-form Temporal-TSGN + DiffPool adaptation,2887,0.5999307239348804,0.6393828114933643,0.6206818358200268,0.5921800213175414,0.7435897435897436,0.41896984924623115,0.5359582161510646,0.535175879396985,0.8223938223938224,0.6484018264840182,0.5947888574144855,667,925,230,1065,False

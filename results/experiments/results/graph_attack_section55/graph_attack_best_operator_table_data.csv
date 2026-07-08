@@ -1,0 +1,3 @@
+Detector,Best Operator,Budget,Conditional ASR,Global ASR,Main Effect,detector_key,operator
+TSGN+Graph2Vec,Value,2,0.4917840375586854,0.3233024691358024,value statistics,graph2vec,value
+TSGN+DiffPool,Combined,2,0.4665354330708661,0.3657407407407407,combined behavior and topology,diffpool,combined

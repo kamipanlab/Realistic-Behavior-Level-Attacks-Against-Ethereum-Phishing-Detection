@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Representative behavior attack results against graph representation learning detectors.}
+\label{tab:graph_attack_representative}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+Detector & Operator & Eligible & Conditional ASR & Global ASR & Avg. Tx & Avg. Aux. & Avg. ETH \\
+\midrule
+TSGN+Graph2Vec & Incoming & 852 & 44.01\% & 28.94\% & 1.55 & 1.00 & 18.72 \\
+TSGN+Graph2Vec & Outgoing & 852 & 35.80\% & 23.53\% & 1.71 & 1.00 & 126.22 \\
+TSGN+Graph2Vec & Diversification & 852 & 46.48\% & 30.56\% & 2.00 & 1.77 & $<10^{-12}$ \\
+TSGN+Graph2Vec & Value & 852 & 49.18\% & 32.33\% & 2.00 & 1.00 & $<10^{-12}$ \\
+TSGN+Graph2Vec & Combined & 852 & 34.51\% & 22.69\% & 2.00 & 1.75 & $<10^{-12}$ \\
+\midrule
+TSGN+DiffPool & Incoming & 1016 & 5.51\% & 4.32\% & 1.52 & 1.00 & 14.64 \\
+TSGN+DiffPool & Outgoing & 1016 & 25.79\% & 20.22\% & 1.70 & 1.00 & 116.67 \\
+TSGN+DiffPool & Diversification & 1016 & 38.39\% & 30.09\% & 2.00 & 1.77 & $<10^{-12}$ \\
+TSGN+DiffPool & Value & 1016 & 30.12\% & 23.61\% & 2.00 & 1.00 & $<10^{-12}$ \\
+TSGN+DiffPool & Combined & 1016 & 46.65\% & 36.57\% & 2.00 & 1.77 & $<10^{-12}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

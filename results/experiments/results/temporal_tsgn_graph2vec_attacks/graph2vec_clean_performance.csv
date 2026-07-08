@@ -1,0 +1,2 @@
+model,detector,evaluated_test_samples,accuracy,macro_precision,macro_recall,macro_f1,benign_precision,benign_recall,benign_f1,phishing_precision,phishing_recall,phishing_f1,roc_auc,confusion_tn,confusion_fp,confusion_fn,confusion_tp,debug_subset
+inductive_temporal_tsgn_graph2vec,Inductive Temporal-TSGN + Graph2Vec,2889,0.6940117687781239,0.6907107172698035,0.6905994978028877,0.6906537527920036,0.7219787100814026,0.7237915881983679,0.722884012539185,0.6594427244582043,0.6574074074074074,0.6584234930448223,0.7511792041570761,1153,440,444,852,False

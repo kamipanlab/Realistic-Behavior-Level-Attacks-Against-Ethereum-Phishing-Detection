@@ -1,0 +1,10 @@
+scope,scope_value,resource_dimension,configuration_count,pearson_correlation_with_asr,spearman_correlation_with_asr
+all_models,all,added_transactions,70,0.7186518017911591,0.7800624541045865
+all_models,all,auxiliary_addresses,70,0.2630115188859728,0.1985467137032369
+all_models,all,transferred_eth,70,0.7265424988203545,0.8043614526772475
+model,lightgbm,added_transactions,35,0.7468079153478894,0.7993271973799139
+model,lightgbm,auxiliary_addresses,35,0.2764144716157969,0.20952749319932293
+model,lightgbm,transferred_eth,35,0.7405436551678813,0.8172133766615979
+model,xgboost,added_transactions,35,0.7245142838914224,0.7970534166119388
+model,xgboost,auxiliary_addresses,35,0.26208121245490473,0.19679750946254557
+model,xgboost,transferred_eth,35,0.7455485070501435,0.829046068654382

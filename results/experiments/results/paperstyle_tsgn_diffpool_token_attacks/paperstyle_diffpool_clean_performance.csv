@@ -1,0 +1,2 @@
+model,detector,evaluated_test_samples,accuracy,macro_precision,macro_recall,macro_f1,benign_precision,benign_recall,benign_f1,phishing_precision,phishing_recall,phishing_f1,roc_auc,confusion_tn,confusion_fp,confusion_fn,confusion_tp,debug_subset
+paperstyle_temporal_tsgn_diffpool_rf,Paper-style Temporal-TSGN + DiffPool representation + RF,2887,0.8188430897125043,0.8174339762538902,0.8156448264488465,0.8164152545824723,0.828518746158574,0.8467336683417085,0.8375271823547685,0.8063492063492064,0.7845559845559845,0.7953033268101761,0.8941136667895462,1348,244,279,1016,False

@@ -1,0 +1,7 @@
+- TSGN+Graph2Vec best: Value at budget 2 (Conditional ASR 49.18%, Global ASR 32.33%).
+- TSGN+DiffPool best: Combined at budget 2 (Conditional ASR 46.65%, Global ASR 36.57%).
+- TSGN+Graph2Vec peaks at small budgets for 3/5 operators.
+- TSGN+DiffPool peaks at small budgets for 2/5 operators.
+- At budget 2, TSGN+Graph2Vec has Diversification stronger than Incoming.
+- At budget 2, TSGN+DiffPool has Diversification, Combined stronger than Incoming.
+- Non-monotonic budget trends: TSGN+Graph2Vec Diversification; TSGN+Graph2Vec Combined; TSGN+DiffPool Incoming; TSGN+DiffPool Outgoing; TSGN+DiffPool Diversification; TSGN+DiffPool Value; TSGN+DiffPool Combined.

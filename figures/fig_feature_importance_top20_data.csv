@@ -1,0 +1,41 @@
+model,rank,feature,importance,controllability
+EtherShield-XGB,1,Incoming transactions/day (normal),0.0586854442954063,Partially controllable
+EtherShield-XGB,2,Activity span (all transactions),0.050944797694683,One way controllable
+EtherShield-XGB,3,Incoming transactions/day (all transactions),0.0491703674197196,Partially controllable
+EtherShield-XGB,4,Mean incoming interval (all transactions),0.0364412106573581,Partially controllable
+EtherShield-XGB,5,Maximum received amount (all transactions),0.0339828692376613,One way controllable
+EtherShield-XGB,6,Normal sent-amount ratio,0.0326153896749019,Partially controllable
+EtherShield-XGB,7,Unique incoming-address ratio (normal),0.0315595753490924,Partially controllable
+EtherShield-XGB,8,Minimum received amount (normal),0.0288290735334157,One way controllable
+EtherShield-XGB,9,Unique incoming-address ratio (all transactions),0.0237878877669572,Partially controllable
+EtherShield-XGB,10,Mean incoming interval (normal),0.0232071429491043,Partially controllable
+EtherShield-XGB,11,Total incoming transactions (all transactions),0.0230725612491369,Directly controllable
+EtherShield-XGB,12,Minimum sent amount (normal),0.0223803520202636,One way controllable
+EtherShield-XGB,13,Unique outgoing-address ratio (normal),0.0220835674554109,Partially controllable
+EtherShield-XGB,14,Mean outgoing interval (all transactions),0.0216352101415395,Partially controllable
+EtherShield-XGB,15,Activity span (normal),0.0214478466659784,One way controllable
+EtherShield-XGB,16,Outgoing transaction ratio (normal),0.0202132165431976,Partially controllable
+EtherShield-XGB,17,Outgoing transaction ratio (all transactions),0.0199453737586736,Partially controllable
+EtherShield-XGB,18,Total incoming transactions (normal),0.0191102940589189,Directly controllable
+EtherShield-XGB,19,Unique incoming addresses (normal),0.0187396295368671,Directly controllable
+EtherShield-XGB,20,Outgoing transactions/day (all transactions),0.0161877907812595,Partially controllable
+EtherShield-LGBM,1,Incoming transactions/day (normal),0.0689665280287228,Partially controllable
+EtherShield-LGBM,2,Incoming transactions/day (all transactions),0.0505723983624396,Partially controllable
+EtherShield-LGBM,3,Activity span (all transactions),0.0427659954288233,One way controllable
+EtherShield-LGBM,4,Maximum received amount (all transactions),0.0399037206436813,One way controllable
+EtherShield-LGBM,5,Unique incoming-address ratio (normal),0.0345166765949193,Partially controllable
+EtherShield-LGBM,6,Mean incoming interval (normal),0.0331898020351621,Partially controllable
+EtherShield-LGBM,7,Total incoming transactions (normal),0.0307826527871476,Directly controllable
+EtherShield-LGBM,8,Mean incoming interval (all transactions),0.0301672530806604,Partially controllable
+EtherShield-LGBM,9,Activity span (normal),0.0281543531427308,One way controllable
+EtherShield-LGBM,10,Minimum sent amount (normal),0.0257400101340356,One way controllable
+EtherShield-LGBM,11,Minimum received amount (normal),0.0245331333793656,One way controllable
+EtherShield-LGBM,12,Normal sent-amount ratio,0.0244893012721295,Partially controllable
+EtherShield-LGBM,13,Unique incoming-address ratio (all transactions),0.0243283196119294,Partially controllable
+EtherShield-LGBM,14,Transactions/day (all transactions),0.0237090300472154,Partially controllable
+EtherShield-LGBM,15,Total incoming transactions (all transactions),0.0214014420206827,Directly controllable
+EtherShield-LGBM,16,Unique outgoing-address ratio (normal),0.0211779893916818,Partially controllable
+EtherShield-LGBM,17,Outgoing transaction ratio (all transactions),0.0205908624759872,Partially controllable
+EtherShield-LGBM,18,Outgoing transaction ratio (normal),0.0197129439103386,Partially controllable
+EtherShield-LGBM,19,Mean outgoing interval (all transactions),0.0183997789018306,Partially controllable
+EtherShield-LGBM,20,Maximum sent amount (all transactions),0.0161810803177411,One way controllable

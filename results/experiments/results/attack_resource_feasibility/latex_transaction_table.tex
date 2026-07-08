@@ -1,0 +1,82 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Transaction resource summary.}
+\label{tab:transaction_resources}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Model & Operator & Budget & ASR & Mean tx & Median tx & Min & Max & SD \\
+\midrule
+LightGBM & incoming & 1 & 0.210 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+LightGBM & incoming & 2 & 0.246 & 1.547 & 2.000 & 1.000 & 2.000 & 0.498 \\
+LightGBM & incoming & 5 & 0.314 & 2.572 & 2.000 & 1.000 & 5.000 & 1.724 \\
+LightGBM & incoming & 10 & 0.339 & 3.505 & 2.000 & 1.000 & 10.000 & 3.428 \\
+LightGBM & incoming & 20 & 0.351 & 4.870 & 2.000 & 1.000 & 20.000 & 6.167 \\
+LightGBM & incoming & 50 & 0.356 & 6.664 & 2.000 & 1.000 & 50.000 & 11.655 \\
+LightGBM & incoming & 100 & 0.367 & 7.468 & 2.000 & 1.000 & 89.000 & 14.380 \\
+LightGBM & outgoing & 1 & 0.395 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+LightGBM & outgoing & 2 & 0.438 & 1.699 & 2.000 & 1.000 & 2.000 & 0.459 \\
+LightGBM & outgoing & 5 & 0.495 & 3.150 & 3.000 & 1.000 & 5.000 & 1.694 \\
+LightGBM & outgoing & 10 & 0.532 & 4.627 & 3.000 & 1.000 & 10.000 & 3.687 \\
+LightGBM & outgoing & 20 & 0.540 & 6.399 & 3.000 & 1.000 & 20.000 & 6.711 \\
+LightGBM & outgoing & 50 & 0.575 & 9.242 & 3.000 & 1.000 & 50.000 & 13.154 \\
+LightGBM & outgoing & 100 & 0.538 & 9.493 & 3.000 & 1.000 & 99.000 & 15.904 \\
+LightGBM & diversification & 1 & 0.163 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+LightGBM & diversification & 2 & 0.323 & 2.000 & 2.000 & 2.000 & 2.000 & 0.000 \\
+LightGBM & diversification & 5 & 0.368 & 4.301 & 5.000 & 2.000 & 5.000 & 1.101 \\
+LightGBM & diversification & 10 & 0.399 & 6.852 & 8.000 & 2.000 & 10.000 & 3.186 \\
+LightGBM & diversification & 20 & 0.470 & 10.359 & 8.000 & 2.000 & 20.000 & 7.281 \\
+LightGBM & diversification & 50 & 0.501 & 15.570 & 8.000 & 2.000 & 50.000 & 15.828 \\
+LightGBM & diversification & 100 & 0.500 & 15.577 & 7.000 & 2.000 & 100.000 & 19.649 \\
+LightGBM & value & 1 & 0.163 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+LightGBM & value & 2 & 0.327 & 2.000 & 2.000 & 2.000 & 2.000 & 0.000 \\
+LightGBM & value & 5 & 0.489 & 4.271 & 5.000 & 2.000 & 5.000 & 1.107 \\
+LightGBM & value & 10 & 0.544 & 6.897 & 8.000 & 2.000 & 10.000 & 3.240 \\
+LightGBM & value & 20 & 0.569 & 10.354 & 8.000 & 2.000 & 20.000 & 7.112 \\
+LightGBM & value & 50 & 0.585 & 15.281 & 8.000 & 2.000 & 50.000 & 15.867 \\
+LightGBM & value & 100 & 0.619 & 17.831 & 8.000 & 2.000 & 100.000 & 21.620 \\
+LightGBM & combined [effectiveness\_guided] & 1 & 0.163 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+LightGBM & combined [effectiveness\_guided] & 2 & 0.405 & 2.000 & 2.000 & 2.000 & 2.000 & 0.000 \\
+LightGBM & combined [effectiveness\_guided] & 5 & 0.372 & 4.292 & 5.000 & 2.000 & 5.000 & 1.107 \\
+LightGBM & combined [effectiveness\_guided] & 10 & 0.483 & 6.890 & 8.000 & 2.000 & 10.000 & 3.243 \\
+LightGBM & combined [effectiveness\_guided] & 20 & 0.527 & 9.902 & 7.000 & 2.000 & 20.000 & 7.138 \\
+LightGBM & combined [effectiveness\_guided] & 50 & 0.555 & 15.218 & 8.000 & 2.000 & 50.000 & 15.507 \\
+LightGBM & combined [effectiveness\_guided] & 100 & 0.567 & 18.222 & 8.000 & 2.000 & 100.000 & 22.611 \\
+XGBoost & incoming & 1 & 0.154 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+XGBoost & incoming & 2 & 0.180 & 1.550 & 2.000 & 1.000 & 2.000 & 0.498 \\
+XGBoost & incoming & 5 & 0.239 & 2.565 & 2.000 & 1.000 & 5.000 & 1.721 \\
+XGBoost & incoming & 10 & 0.259 & 3.482 & 2.000 & 1.000 & 10.000 & 3.414 \\
+XGBoost & incoming & 20 & 0.265 & 4.885 & 2.000 & 1.000 & 20.000 & 6.180 \\
+XGBoost & incoming & 50 & 0.287 & 6.591 & 2.000 & 1.000 & 50.000 & 11.561 \\
+XGBoost & incoming & 100 & 0.302 & 7.546 & 2.000 & 1.000 & 89.000 & 14.538 \\
+XGBoost & outgoing & 1 & 0.316 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+XGBoost & outgoing & 2 & 0.402 & 1.701 & 2.000 & 1.000 & 2.000 & 0.458 \\
+XGBoost & outgoing & 5 & 0.481 & 3.153 & 3.000 & 1.000 & 5.000 & 1.699 \\
+XGBoost & outgoing & 10 & 0.497 & 4.627 & 3.000 & 1.000 & 10.000 & 3.694 \\
+XGBoost & outgoing & 20 & 0.516 & 6.381 & 3.000 & 1.000 & 20.000 & 6.706 \\
+XGBoost & outgoing & 50 & 0.545 & 9.271 & 3.000 & 1.000 & 50.000 & 13.178 \\
+XGBoost & outgoing & 100 & 0.520 & 9.482 & 3.000 & 1.000 & 99.000 & 15.943 \\
+XGBoost & diversification & 1 & 0.086 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+XGBoost & diversification & 2 & 0.254 & 2.000 & 2.000 & 2.000 & 2.000 & 0.000 \\
+XGBoost & diversification & 5 & 0.260 & 4.301 & 5.000 & 2.000 & 5.000 & 1.101 \\
+XGBoost & diversification & 10 & 0.337 & 6.838 & 8.000 & 2.000 & 10.000 & 3.193 \\
+XGBoost & diversification & 20 & 0.429 & 10.335 & 8.000 & 2.000 & 20.000 & 7.274 \\
+XGBoost & diversification & 50 & 0.450 & 15.512 & 8.000 & 2.000 & 50.000 & 15.770 \\
+XGBoost & diversification & 100 & 0.428 & 15.550 & 7.000 & 2.000 & 100.000 & 19.581 \\
+XGBoost & value & 1 & 0.086 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+XGBoost & value & 2 & 0.260 & 2.000 & 2.000 & 2.000 & 2.000 & 0.000 \\
+XGBoost & value & 5 & 0.381 & 4.274 & 5.000 & 2.000 & 5.000 & 1.108 \\
+XGBoost & value & 10 & 0.496 & 6.892 & 8.000 & 2.000 & 10.000 & 3.237 \\
+XGBoost & value & 20 & 0.524 & 10.335 & 8.000 & 2.000 & 20.000 & 7.113 \\
+XGBoost & value & 50 & 0.534 & 15.266 & 7.500 & 2.000 & 50.000 & 15.885 \\
+XGBoost & value & 100 & 0.569 & 17.737 & 8.000 & 2.000 & 100.000 & 21.627 \\
+XGBoost & combined [effectiveness\_guided] & 1 & 0.086 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+XGBoost & combined [effectiveness\_guided] & 2 & 0.396 & 2.000 & 2.000 & 2.000 & 2.000 & 0.000 \\
+XGBoost & combined [effectiveness\_guided] & 5 & 0.273 & 4.283 & 5.000 & 2.000 & 5.000 & 1.112 \\
+XGBoost & combined [effectiveness\_guided] & 10 & 0.436 & 6.864 & 8.000 & 2.000 & 10.000 & 3.249 \\
+XGBoost & combined [effectiveness\_guided] & 20 & 0.505 & 9.895 & 7.000 & 2.000 & 20.000 & 7.118 \\
+XGBoost & combined [effectiveness\_guided] & 50 & 0.519 & 15.134 & 8.000 & 2.000 & 50.000 & 15.485 \\
+XGBoost & combined [effectiveness\_guided] & 100 & 0.530 & 18.182 & 8.000 & 2.000 & 100.000 & 22.551 \\
+\bottomrule
+\end{tabular}
+\end{table*}

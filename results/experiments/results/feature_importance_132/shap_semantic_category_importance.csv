@@ -1,0 +1,25 @@
+model,split,semantic_category,total_mean_abs_shap,total_normalized_importance,number_of_features
+xgboost,train,Temporal activity,4.912426974275149,0.4204508115799399,33
+xgboost,train,Financial amount,3.03182673433912,0.2594916949419712,45
+xgboost,train,Amount-type ratio,0.5644774967804551,0.04831319011282176,10
+xgboost,train,Address interaction,1.4490442048409022,0.12402256868517725,12
+xgboost,train,Transaction activity and direction,1.466515509673627,0.1255179235995456,18
+xgboost,train,Transaction-type ratio,0.25942307960940525,0.02220382037194213,14
+xgboost,test,Temporal activity,4.919422591221519,0.4185233043390326,33
+xgboost,test,Financial amount,3.079388534097234,0.2619811237054819,45
+xgboost,test,Amount-type ratio,0.5783113799989223,0.04920024337479845,10
+xgboost,test,Address interaction,1.4579174929531291,0.1240333473906503,12
+xgboost,test,Transaction activity and direction,1.4643229435605463,0.1245782944624807,18
+xgboost,test,Transaction-type ratio,0.25487526558572426,0.021683690898498753,14
+lightgbm,train,Temporal activity,9.366611053679716,0.4184936522799639,33
+lightgbm,train,Financial amount,6.215044991164381,0.27768387760852736,45
+lightgbm,train,Address interaction,2.464846795086817,0.11012763652454718,12
+lightgbm,train,Transaction activity and direction,3.0887661568075138,0.13800391866312298,18
+lightgbm,train,Amount-type ratio,0.7877356635664597,0.03519548030635896,10
+lightgbm,train,Transaction-type ratio,0.4587232408238032,0.020495434617479654,14
+lightgbm,test,Temporal activity,9.330253602719628,0.41563800651539573,33
+lightgbm,test,Financial amount,6.309857538018416,0.2810873873496498,45
+lightgbm,test,Address interaction,2.472285866763955,0.11013376623529662,12
+lightgbm,test,Transaction activity and direction,3.077298715407757,0.13708548105826907,18
+lightgbm,test,Amount-type ratio,0.8055443970812681,0.03588486247200304,10
+lightgbm,test,Transaction-type ratio,0.45278786701170987,0.02017049636938582,14

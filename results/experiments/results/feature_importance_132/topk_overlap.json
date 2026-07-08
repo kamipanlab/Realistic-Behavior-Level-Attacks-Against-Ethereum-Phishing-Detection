@@ -1,0 +1,214 @@
+{
+  "train": {
+    "5": {
+      "overlap_count": 4,
+      "overlap_fraction_of_k": 0.8,
+      "jaccard": 0.6666666666666666,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "maximum_amount_ever_received_all",
+        "time_since_first_until_last_transaction_all"
+      ]
+    },
+    "10": {
+      "overlap_count": 7,
+      "overlap_fraction_of_k": 0.7,
+      "jaccard": 0.5384615384615384,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "maximum_amount_ever_received_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "time_since_first_until_last_transaction_all"
+      ]
+    },
+    "15": {
+      "overlap_count": 13,
+      "overlap_fraction_of_k": 0.8666666666666667,
+      "jaccard": 0.7647058823529411,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "maximum_amount_ever_received_all",
+        "minimum_amount_ever_received_normal",
+        "minimum_amount_ever_sent_normal",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "time_since_first_until_last_transaction_all",
+        "time_since_first_until_last_transaction_normal",
+        "total_number_of_incoming_transactions_all"
+      ]
+    },
+    "20": {
+      "overlap_count": 18,
+      "overlap_fraction_of_k": 0.9,
+      "jaccard": 0.8181818181818182,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "average_time_between_outgoing_transactions_all",
+        "maximum_amount_ever_received_all",
+        "minimum_amount_ever_received_normal",
+        "minimum_amount_ever_sent_normal",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_all",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_normal",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "proportion_of_unique_outgoing_addresses_out_of_all_outgoing_transactions_normal",
+        "time_since_first_until_last_transaction_all",
+        "time_since_first_until_last_transaction_normal",
+        "total_number_of_incoming_transactions_all",
+        "total_number_of_incoming_transactions_normal"
+      ]
+    },
+    "30": {
+      "overlap_count": 27,
+      "overlap_fraction_of_k": 0.9,
+      "jaccard": 0.8181818181818182,
+      "features": [
+        "average_amount_received_for_each_transaction_normal",
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_number_of_outgoing_transactions_per_day_all",
+        "average_number_of_transactions_per_day_all",
+        "average_number_of_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "average_time_between_outgoing_transactions_all",
+        "average_time_between_outgoing_transactions_normal",
+        "maximum_amount_ever_received_all",
+        "maximum_amount_ever_sent_all",
+        "minimum_amount_ever_received_normal",
+        "minimum_amount_ever_sent_normal",
+        "number_of_unique_incoming_addresses_normal",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_all",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_normal",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "proportion_of_unique_outgoing_addresses_out_of_all_outgoing_transactions_normal",
+        "shortest_interval_between_two_transactions_all",
+        "time_since_first_until_last_transaction_all",
+        "time_since_first_until_last_transaction_normal",
+        "total_amount_ever_received_normal",
+        "total_number_of_incoming_transactions_all",
+        "total_number_of_incoming_transactions_normal"
+      ]
+    }
+  },
+  "test": {
+    "5": {
+      "overlap_count": 4,
+      "overlap_fraction_of_k": 0.8,
+      "jaccard": 0.6666666666666666,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "maximum_amount_ever_received_all",
+        "time_since_first_until_last_transaction_all"
+      ]
+    },
+    "10": {
+      "overlap_count": 7,
+      "overlap_fraction_of_k": 0.7,
+      "jaccard": 0.5384615384615384,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "maximum_amount_ever_received_all",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "time_since_first_until_last_transaction_all"
+      ]
+    },
+    "15": {
+      "overlap_count": 13,
+      "overlap_fraction_of_k": 0.8666666666666667,
+      "jaccard": 0.7647058823529411,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "maximum_amount_ever_received_all",
+        "minimum_amount_ever_received_normal",
+        "minimum_amount_ever_sent_normal",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "time_since_first_until_last_transaction_all",
+        "time_since_first_until_last_transaction_normal",
+        "total_number_of_incoming_transactions_all"
+      ]
+    },
+    "20": {
+      "overlap_count": 18,
+      "overlap_fraction_of_k": 0.9,
+      "jaccard": 0.8181818181818182,
+      "features": [
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "average_time_between_outgoing_transactions_all",
+        "maximum_amount_ever_received_all",
+        "minimum_amount_ever_received_normal",
+        "minimum_amount_ever_sent_normal",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_all",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_normal",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "proportion_of_unique_outgoing_addresses_out_of_all_outgoing_transactions_normal",
+        "time_since_first_until_last_transaction_all",
+        "time_since_first_until_last_transaction_normal",
+        "total_number_of_incoming_transactions_all",
+        "total_number_of_incoming_transactions_normal"
+      ]
+    },
+    "30": {
+      "overlap_count": 27,
+      "overlap_fraction_of_k": 0.9,
+      "jaccard": 0.8181818181818182,
+      "features": [
+        "average_amount_received_for_each_transaction_normal",
+        "average_number_of_incoming_transactions_per_day_all",
+        "average_number_of_incoming_transactions_per_day_normal",
+        "average_number_of_outgoing_transactions_per_day_all",
+        "average_number_of_transactions_per_day_all",
+        "average_number_of_transactions_per_day_normal",
+        "average_time_between_incoming_transactions_all",
+        "average_time_between_incoming_transactions_normal",
+        "average_time_between_outgoing_transactions_all",
+        "average_time_between_outgoing_transactions_normal",
+        "maximum_amount_ever_received_all",
+        "maximum_amount_ever_sent_all",
+        "minimum_amount_ever_received_normal",
+        "minimum_amount_ever_sent_normal",
+        "number_of_unique_incoming_addresses_normal",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_all",
+        "proportion_of_all_outgoing_transactions_out_of_all_transactions_normal",
+        "proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all",
+        "proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal",
+        "proportion_of_unique_outgoing_addresses_out_of_all_outgoing_transactions_normal",
+        "shortest_interval_between_two_transactions_all",
+        "time_since_first_until_last_transaction_all",
+        "time_since_first_until_last_transaction_normal",
+        "total_amount_ever_received_normal",
+        "total_number_of_incoming_transactions_all",
+        "total_number_of_incoming_transactions_normal"
+      ]
+    }
+  }
+}

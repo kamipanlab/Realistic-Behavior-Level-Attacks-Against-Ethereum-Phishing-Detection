@@ -1,0 +1,21 @@
+model,rank,feature,importance
+EtherShield-XGB,1,Average incoming transactions per day (normal),0.0586854442954063
+EtherShield-XGB,2,Time from first to last transaction (all aggregate),0.050944797694683
+EtherShield-XGB,3,Average incoming transactions per day (all aggregate),0.0491703674197196
+EtherShield-XGB,4,Average time between incoming transactions (all aggregate),0.0364412106573581
+EtherShield-XGB,5,Maximum received amount (all aggregate),0.0339828692376613
+EtherShield-XGB,6,Normal sent amount / all transferred amount,0.0326153896749019
+EtherShield-XGB,7,Unique incoming address ratio (normal),0.0315595753490924
+EtherShield-XGB,8,Minimum received amount (normal),0.0288290735334157
+EtherShield-XGB,9,Unique incoming address ratio (all aggregate),0.0237878877669572
+EtherShield-XGB,10,Average time between incoming transactions (normal),0.0232071429491043
+EtherShield-LGBM,1,Average incoming transactions per day (normal),0.0689665280287228
+EtherShield-LGBM,2,Average incoming transactions per day (all aggregate),0.0505723983624396
+EtherShield-LGBM,3,Time from first to last transaction (all aggregate),0.0427659954288233
+EtherShield-LGBM,4,Maximum received amount (all aggregate),0.0399037206436813
+EtherShield-LGBM,5,Unique incoming address ratio (normal),0.0345166765949193
+EtherShield-LGBM,6,Average time between incoming transactions (normal),0.0331898020351621
+EtherShield-LGBM,7,Incoming transaction count (normal),0.0307826527871476
+EtherShield-LGBM,8,Average time between incoming transactions (all aggregate),0.0301672530806604
+EtherShield-LGBM,9,Time from first to last transaction (normal),0.0281543531427308
+EtherShield-LGBM,10,Minimum sent amount (normal),0.0257400101340356

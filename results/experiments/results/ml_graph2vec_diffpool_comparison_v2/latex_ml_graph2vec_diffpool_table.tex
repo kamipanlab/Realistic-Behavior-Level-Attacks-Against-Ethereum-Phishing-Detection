@@ -1,0 +1,152 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Behavior-attack comparison across tabular and graph detectors.}
+\label{tab:ml_graph_diffpool}
+\begin{tabular}{lllrrrr}
+\toprule
+Detector & Operator & Budget & Eligible & Global ASR & Conditional ASR & Common-target ASR \\ 
+\midrule
+XGBoost & incoming & 1 & 1190 & 0.141 & 0.154 & 0.005 \\
+XGBoost & incoming & 2 & 1190 & 0.165 & 0.180 & 0.005 \\
+XGBoost & incoming & 5 & 1190 & 0.220 & 0.239 & 0.005 \\
+XGBoost & incoming & 10 & 1190 & 0.238 & 0.259 & 0.005 \\
+XGBoost & incoming & 20 & 1190 & 0.243 & 0.265 & 0.014 \\
+XGBoost & incoming & 50 & 1190 & 0.264 & 0.287 & 0.074 \\
+XGBoost & incoming & 100 & 1190 & 0.277 & 0.302 & 0.069 \\
+XGBoost & outgoing & 1 & 1190 & 0.290 & 0.316 & 0.636 \\
+XGBoost & outgoing & 2 & 1190 & 0.369 & 0.402 & 0.829 \\
+XGBoost & outgoing & 5 & 1190 & 0.441 & 0.481 & 0.885 \\
+XGBoost & outgoing & 10 & 1190 & 0.456 & 0.497 & 0.834 \\
+XGBoost & outgoing & 20 & 1190 & 0.474 & 0.516 & 0.876 \\
+XGBoost & outgoing & 50 & 1190 & 0.500 & 0.545 & 0.820 \\
+XGBoost & outgoing & 100 & 1190 & 0.478 & 0.520 & 0.862 \\
+XGBoost & diversification & 1 & 1190 & 0.079 & 0.086 & 0.005 \\
+XGBoost & diversification & 2 & 1190 & 0.233 & 0.254 & 0.005 \\
+XGBoost & diversification & 5 & 1190 & 0.238 & 0.260 & 0.005 \\
+XGBoost & diversification & 10 & 1190 & 0.309 & 0.337 & 0.032 \\
+XGBoost & diversification & 20 & 1190 & 0.394 & 0.429 & 0.240 \\
+XGBoost & diversification & 50 & 1190 & 0.413 & 0.450 & 0.226 \\
+XGBoost & diversification & 100 & 1190 & 0.393 & 0.428 & 0.198 \\
+XGBoost & value & 1 & 1190 & 0.079 & 0.086 & 0.005 \\
+XGBoost & value & 2 & 1190 & 0.238 & 0.260 & 0.005 \\
+XGBoost & value & 5 & 1190 & 0.350 & 0.381 & 0.005 \\
+XGBoost & value & 10 & 1190 & 0.455 & 0.496 & 0.005 \\
+XGBoost & value & 20 & 1190 & 0.481 & 0.524 & 0.005 \\
+XGBoost & value & 50 & 1190 & 0.491 & 0.534 & 0.009 \\
+XGBoost & value & 100 & 1190 & 0.522 & 0.569 & 0.092 \\
+XGBoost & combined & 1 & 1190 & 0.079 & 0.086 & 0.005 \\
+XGBoost & combined & 2 & 1190 & 0.363 & 0.396 & 0.986 \\
+XGBoost & combined & 5 & 1190 & 0.251 & 0.273 & 0.124 \\
+XGBoost & combined & 10 & 1190 & 0.400 & 0.436 & 0.129 \\
+XGBoost & combined & 20 & 1190 & 0.464 & 0.505 & 0.175 \\
+XGBoost & combined & 50 & 1190 & 0.477 & 0.519 & 0.129 \\
+XGBoost & combined & 100 & 1190 & 0.487 & 0.530 & 0.212 \\
+LightGBM & incoming & 1 & 1181 & 0.191 & 0.210 & 0.005 \\
+LightGBM & incoming & 2 & 1181 & 0.224 & 0.246 & 0.005 \\
+LightGBM & incoming & 5 & 1181 & 0.286 & 0.314 & 0.005 \\
+LightGBM & incoming & 10 & 1181 & 0.309 & 0.339 & 0.005 \\
+LightGBM & incoming & 20 & 1181 & 0.319 & 0.351 & 0.005 \\
+LightGBM & incoming & 50 & 1181 & 0.324 & 0.356 & 0.115 \\
+LightGBM & incoming & 100 & 1181 & 0.335 & 0.367 & 0.083 \\
+LightGBM & outgoing & 1 & 1181 & 0.360 & 0.395 & 0.986 \\
+LightGBM & outgoing & 2 & 1181 & 0.399 & 0.438 & 0.963 \\
+LightGBM & outgoing & 5 & 1181 & 0.451 & 0.495 & 0.982 \\
+LightGBM & outgoing & 10 & 1181 & 0.485 & 0.532 & 0.982 \\
+LightGBM & outgoing & 20 & 1181 & 0.492 & 0.540 & 0.977 \\
+LightGBM & outgoing & 50 & 1181 & 0.524 & 0.575 & 0.982 \\
+LightGBM & outgoing & 100 & 1181 & 0.490 & 0.538 & 0.986 \\
+LightGBM & diversification & 1 & 1181 & 0.148 & 0.163 & 0.005 \\
+LightGBM & diversification & 2 & 1181 & 0.295 & 0.323 & 0.005 \\
+LightGBM & diversification & 5 & 1181 & 0.336 & 0.368 & 0.005 \\
+LightGBM & diversification & 10 & 1181 & 0.363 & 0.399 & 0.005 \\
+LightGBM & diversification & 20 & 1181 & 0.428 & 0.470 & 0.111 \\
+LightGBM & diversification & 50 & 1181 & 0.457 & 0.501 & 0.189 \\
+LightGBM & diversification & 100 & 1181 & 0.455 & 0.500 & 0.198 \\
+LightGBM & value & 1 & 1181 & 0.148 & 0.163 & 0.005 \\
+LightGBM & value & 2 & 1181 & 0.298 & 0.327 & 0.005 \\
+LightGBM & value & 5 & 1181 & 0.446 & 0.489 & 0.005 \\
+LightGBM & value & 10 & 1181 & 0.495 & 0.544 & 0.005 \\
+LightGBM & value & 20 & 1181 & 0.519 & 0.569 & 0.005 \\
+LightGBM & value & 50 & 1181 & 0.533 & 0.585 & 0.037 \\
+LightGBM & value & 100 & 1181 & 0.564 & 0.619 & 0.152 \\
+LightGBM & combined & 1 & 1181 & 0.148 & 0.163 & 0.005 \\
+LightGBM & combined & 2 & 1181 & 0.369 & 0.405 & 0.986 \\
+LightGBM & combined & 5 & 1181 & 0.339 & 0.372 & 0.124 \\
+LightGBM & combined & 10 & 1181 & 0.441 & 0.483 & 0.129 \\
+LightGBM & combined & 20 & 1181 & 0.480 & 0.527 & 0.175 \\
+LightGBM & combined & 50 & 1181 & 0.505 & 0.555 & 0.143 \\
+LightGBM & combined & 100 & 1181 & 0.517 & 0.567 & 0.235 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 1 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 2 & 852 & 0.227 & 0.345 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 5 & 852 & 0.303 & 0.461 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 10 & 852 & 0.287 & 0.437 & 0.908 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 20 & 852 & 0.306 & 0.465 & 0.899 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 50 & 852 & 0.285 & 0.433 & 0.917 \\
+Inductive Temporal-TSGN + Graph2Vec & combined & 100 & 852 & 0.272 & 0.414 & 0.908 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 1 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 2 & 852 & 0.306 & 0.465 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 5 & 852 & 0.305 & 0.464 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 10 & 852 & 0.302 & 0.459 & 0.922 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 20 & 852 & 0.304 & 0.462 & 0.922 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 50 & 852 & 0.299 & 0.454 & 0.912 \\
+Inductive Temporal-TSGN + Graph2Vec & diversification & 100 & 852 & 0.309 & 0.469 & 0.945 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 1 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 2 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 5 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 10 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 20 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 50 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & incoming & 100 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 1 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 2 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 5 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 10 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 20 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 50 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & outgoing & 100 & 852 & 0.235 & 0.358 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 1 & 852 & 0.289 & 0.440 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 2 & 852 & 0.323 & 0.492 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 5 & 852 & 0.323 & 0.492 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 10 & 852 & 0.323 & 0.492 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 20 & 852 & 0.323 & 0.492 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 50 & 852 & 0.323 & 0.492 & 0.986 \\
+Inductive Temporal-TSGN + Graph2Vec & value & 100 & 852 & 0.323 & 0.492 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 1 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 2 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 5 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 10 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 20 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 50 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & incoming & 100 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 1 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 2 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 5 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 10 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 20 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 50 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & outgoing & 100 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 1 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 2 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 5 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 10 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 20 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 50 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & diversification & 100 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 1 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 2 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 5 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 10 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 20 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 50 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & value & 100 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 1 & 217 & 0.165 & 0.986 & 0.986 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 2 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 5 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 10 & 217 & 0.167 & 0.995 & 0.995 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 20 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 50 & 217 & 0.167 & 1.000 & 1.000 \\
+Inductive star-form Temporal-TSGN + DiffPool adaptation & combined & 100 & 217 & 0.167 & 0.995 & 0.995 \\
+\bottomrule
+\end{tabular}
+\end{table*}

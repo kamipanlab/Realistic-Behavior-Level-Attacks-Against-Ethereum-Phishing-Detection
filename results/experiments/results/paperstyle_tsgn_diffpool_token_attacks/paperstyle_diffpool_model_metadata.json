@@ -1,0 +1,140 @@
+{
+  "model_id": "paperstyle_temporal_tsgn_diffpool_rf",
+  "detector_label": "Paper-style Temporal-TSGN + DiffPool representation + RF",
+  "scientific_framing": "paper-style Temporal-TSGN DiffPool representation plus RF adapted for behavior attacks",
+  "not_exact_original_tsgn": true,
+  "transaction_scope": "normal_internal_token",
+  "node_feature_transform": "log1p",
+  "training_uses_only_training_graphs": true,
+  "test_used_for_model_selection": false,
+  "adversarial_training": false,
+  "uses_132_tabular_feature_values": false,
+  "graph_cache_schema_version": "star_tn_temporal_tsgn_native_token_arrays_v5",
+  "normalization": "masked_arithmetic_batch_norm_v4",
+  "encoder_architecture": {
+    "source": "Inductive star-form Temporal-TSGN + DiffPool adaptation",
+    "branches_trained_separately": [
+      "tn",
+      "temporal_tsgn"
+    ],
+    "first_pool_clusters": 750,
+    "second_pool_clusters": 188,
+    "hidden_channels": 64,
+    "embedding_dimension_per_branch": 64
+  },
+  "rf_pipeline": {
+    "pca_dimension": 64,
+    "pipeline_order": [
+      "pre_pca_scaler",
+      "pca",
+      "post_pca_scaler",
+      "random_forest"
+    ],
+    "rf_best_params": {
+      "n_estimators": 200
+    },
+    "rf_grid": [
+      20,
+      50,
+      100,
+      200
+    ],
+    "cv": 10,
+    "random_state": 1,
+    "class_weight": null
+  },
+  "split": {
+    "source": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/experiments/results/clean_baselines_132/test_predictions.csv",
+    "saved_train_address_hash": "f9620de7b066aae16171578b8561e544df606dd2953146a6a4092be2b2ea7066",
+    "saved_test_address_hash": "20606588136e11445892916b8232b136e63fc776cbbe6a3863645f391031cee1",
+    "selected_training_address_hash": "c45e9582d0cad8df0e7666f7200c4bc253cc6726ada8366142b45f3921370c62"
+  },
+  "training": {
+    "requested_epochs_per_encoder": 100,
+    "tn_best_epoch": 99,
+    "tn_best_validation_phishing_f1": 0.6412825651302605,
+    "tn_best_validation_macro_f1_at_selected_epoch": 0.576772072755866,
+    "temporal_best_epoch": 37,
+    "temporal_best_validation_phishing_f1": 0.6401414677276747,
+    "temporal_best_validation_macro_f1_at_selected_epoch": 0.48146840441292216,
+    "encoder_train_addresses": 7793,
+    "validation_addresses": 866,
+    "rf_train_addresses": 8659
+  },
+  "embedding_diagnostics": {
+    "train": {
+      "name": "train",
+      "shape": [
+        8659,
+        128
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 684232.5,
+      "max_abs": 684232.5,
+      "median_abs": 0.0,
+      "p99_abs": 719.2964697265613
+    },
+    "clean_test": {
+      "name": "clean_test",
+      "shape": [
+        2887,
+        128
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 41887.90234375,
+      "max_abs": 41887.90234375,
+      "median_abs": 0.0,
+      "p99_abs": 715.9089569091814
+    }
+  },
+  "dense_feasibility": {
+    "max_dense_nodes": 10000,
+    "excluded_dense_infeasible_addresses": 9,
+    "excluded_dense_infeasible_test_phishing": 1
+  },
+  "token_history_coverage": {
+    "required_address_count": 11555,
+    "token_types": {
+      "erc20": {
+        "directory": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/erc20_token_transactions",
+        "available": 11555,
+        "missing": 0,
+        "errors_without_json": 0,
+        "missing_examples": []
+      },
+      "erc721": {
+        "directory": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/erc721_token_transactions",
+        "available": 11555,
+        "missing": 0,
+        "errors_without_json": 0,
+        "missing_examples": []
+      },
+      "erc1155": {
+        "directory": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/erc1155_token_transactions",
+        "available": 11555,
+        "missing": 0,
+        "errors_without_json": 0,
+        "missing_examples": []
+      }
+    },
+    "complete": true
+  },
+  "observation_timestamp": 1781971200,
+  "observation_timestamp_source": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/experiments/results/behavior_attacks_main/benign_behavior_statistics.json",
+  "frozen_fingerprint_before_inference": {
+    "tn": "a168a77031d81fb37ef02d6da608d131cb3613fdafb8fae6645abe0dcdfe7e1f",
+    "temporal": "0024b64c49ed44aec5b1a1da0a448390ab8559223b8d6b9b369da8600aba8137"
+  },
+  "frozen_fingerprint_after_adversarial_inference": {
+    "tn": "a168a77031d81fb37ef02d6da608d131cb3613fdafb8fae6645abe0dcdfe7e1f",
+    "temporal": "0024b64c49ed44aec5b1a1da0a448390ab8559223b8d6b9b369da8600aba8137"
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "torch_geometric": "2.6.1"
+  },
+  "debug_subset": false,
+  "unused_tabular_feature_count": 132
+}

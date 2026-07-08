@@ -1,0 +1,36 @@
+\begin{tabular}{rlllrr}
+\toprule
+Rank & Feature & Scope & Category & XGBoost & LightGBM \\
+\midrule
+1 & average\_number\_of\_incoming\_transactions\_per\_day\_normal & normal & Temporal activity & 0.0589 & 0.0685 \\
+2 & time\_since\_first\_until\_last\_transaction\_all & all & Temporal activity & 0.0517 & 0.0435 \\
+3 & average\_number\_of\_incoming\_transactions\_per\_day\_all & all & Temporal activity & 0.0478 & 0.0494 \\
+4 & maximum\_amount\_ever\_received\_all & all & Financial amount & 0.0344 & 0.0406 \\
+5 & average\_time\_between\_incoming\_transactions\_all & all & Temporal activity & 0.0359 & 0.0298 \\
+6 & proportion\_of\_unique\_incoming\_addresses\_out\_of\_all\_incoming\_transactions\_normal & normal & Address interaction & 0.0324 & 0.0351 \\
+7 & proportion\_of\_amount\_sent\_by\_normal\_transactions\_out\_of\_all\_amount\_transferred & cross\_type\_ratio & Amount-type ratio & 0.0335 & 0.0253 \\
+8 & average\_time\_between\_incoming\_transactions\_normal & normal & Temporal activity & 0.0227 & 0.0321 \\
+9 & minimum\_amount\_ever\_received\_normal & normal & Financial amount & 0.0284 & 0.0241 \\
+10 & proportion\_of\_unique\_incoming\_addresses\_out\_of\_all\_incoming\_transactions\_all & all & Address interaction & 0.0239 & 0.0245 \\
+11 & time\_since\_first\_until\_last\_transaction\_normal & normal & Temporal activity & 0.0222 & 0.0286 \\
+12 & minimum\_amount\_ever\_sent\_normal & normal & Financial amount & 0.0221 & 0.0252 \\
+13 & total\_number\_of\_incoming\_transactions\_normal & normal & Transaction activity and direction & 0.0191 & 0.0304 \\
+14 & total\_number\_of\_incoming\_transactions\_all & all & Transaction activity and direction & 0.0231 & 0.0214 \\
+15 & proportion\_of\_unique\_outgoing\_addresses\_out\_of\_all\_outgoing\_transactions\_normal & normal & Address interaction & 0.0217 & 0.0210 \\
+16 & average\_time\_between\_outgoing\_transactions\_all & all & Temporal activity & 0.0215 & 0.0183 \\
+17 & proportion\_of\_all\_outgoing\_transactions\_out\_of\_all\_transactions\_normal & normal & Transaction activity and direction & 0.0200 & 0.0195 \\
+18 & proportion\_of\_all\_outgoing\_transactions\_out\_of\_all\_transactions\_all & all & Transaction activity and direction & 0.0197 & 0.0203 \\
+19 & average\_number\_of\_transactions\_per\_day\_all & all & Temporal activity & 0.0149 & 0.0237 \\
+20 & total\_amount\_ever\_received\_normal & normal & Financial amount & 0.0167 & 0.0161 \\
+21 & number\_of\_unique\_incoming\_addresses\_normal & normal & Address interaction & 0.0186 & 0.0148 \\
+22 & maximum\_amount\_ever\_sent\_all & all & Financial amount & 0.0152 & 0.0162 \\
+23 & average\_number\_of\_outgoing\_transactions\_per\_day\_all & all & Temporal activity & 0.0157 & 0.0130 \\
+24 & shortest\_interval\_between\_two\_transactions\_all & all & Temporal activity & 0.0151 & 0.0130 \\
+25 & average\_number\_of\_transactions\_per\_day\_normal & normal & Temporal activity & 0.0149 & 0.0121 \\
+26 & average\_amount\_received\_for\_each\_transaction\_normal & normal & Financial amount & 0.0122 & 0.0135 \\
+27 & total\_number\_of\_transactions\_all & all & Transaction activity and direction & 0.0097 & 0.0152 \\
+28 & average\_time\_between\_outgoing\_transactions\_normal & normal & Temporal activity & 0.0147 & 0.0114 \\
+29 & average\_number\_of\_outgoing\_transactions\_per\_day\_normal & normal & Temporal activity & 0.0105 & 0.0117 \\
+30 & longest\_interval\_between\_two\_transactions\_all & all & Temporal activity & 0.0113 & 0.0095 \\
+\bottomrule
+\end{tabular}

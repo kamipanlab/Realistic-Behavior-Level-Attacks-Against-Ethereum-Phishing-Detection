@@ -1,0 +1,61 @@
+model,split,rank,feature,scope_group,semantic_category,normalized_importance,benign_median,phishing_median,desired_direction,controllability,controllability_weight,direction_feasibility,feasible_operator,attackability_score
+xgboost,train,1,average_number_of_incoming_transactions_per_day_normal,normal,Temporal activity,0.0586854442954063,0.0007235665348216,0.00166809791018335,decrease,partially_controllable,0.5,0.5,O1,0.014671361073851575
+xgboost,train,2,time_since_first_until_last_transaction_all,all,Temporal activity,0.050944797694683,17896226.0,823242.5,increase,one_way_controllable,0.25,1.0,O1;O2 [constrained_temporal],0.01273619942367075
+xgboost,train,3,average_number_of_incoming_transactions_per_day_all,all,Temporal activity,0.0491703674197196,0.000747282803183,0.0018363839399354,decrease,partially_controllable,0.5,0.5,O1,0.0122925918549299
+xgboost,train,4,average_time_between_incoming_transactions_all,all,Temporal activity,0.0364412106573581,87312.0,12448.259782608697,increase,partially_controllable,0.5,0.5,O1 [constrained_temporal],0.009110302664339525
+xgboost,train,5,maximum_amount_ever_received_all,all,Financial amount,0.0339828692376613,5.504e+17,1.28611305e+18,decrease,one_way_controllable,0.25,0.0,O1;O4,0.0
+xgboost,train,6,proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred,cross_type_ratio,Amount-type ratio,0.0326153896749019,0.4990567826807334,0.4995752350620152,decrease,partially_controllable,0.5,0.5,O2;O4,0.008153847418725475
+xgboost,train,7,proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal,normal,Address interaction,0.0315595753490924,1.0,0.9,increase,partially_controllable,0.5,0.5,O3,0.0078898938372731
+xgboost,train,8,minimum_amount_ever_received_normal,normal,Financial amount,0.0288290735334157,1e+16,6160550000000000.0,increase,one_way_controllable,0.25,0.0,O1;O4,0.0
+xgboost,train,9,proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all,all,Address interaction,0.0237878877669572,1.0,0.8883648474430597,increase,partially_controllable,0.5,0.5,O3,0.0059469719417393
+xgboost,train,10,average_time_between_incoming_transactions_normal,normal,Temporal activity,0.0232071429491043,15945.5,10844.20625,increase,partially_controllable,0.5,0.5,O1 [constrained_temporal],0.005801785737276075
+xgboost,train,11,total_number_of_incoming_transactions_all,all,Transaction activity and direction,0.0230725612491369,2.0,5.0,decrease,controllable,1.0,0.0,O1,0.0
+xgboost,train,12,minimum_amount_ever_sent_normal,normal,Financial amount,0.0223803520202636,0.0,3970894502434000.0,decrease,one_way_controllable,0.25,1.0,O2;O4,0.0055950880050659
+xgboost,train,13,proportion_of_unique_outgoing_addresses_out_of_all_outgoing_transactions_normal,normal,Address interaction,0.0220835674554109,0.75,0.758408705483324,decrease,partially_controllable,0.5,0.5,O3,0.005520891863852725
+xgboost,train,14,average_time_between_outgoing_transactions_all,all,Temporal activity,0.0216352101415395,893592.0,227.5,increase,partially_controllable,0.5,0.5,O2 [constrained_temporal],0.005408802535384875
+xgboost,train,15,time_since_first_until_last_transaction_normal,normal,Temporal activity,0.0214478466659784,17422370.0,803308.5,increase,one_way_controllable,0.25,1.0,O1;O2 [constrained_temporal],0.0053619616664946
+xgboost,train,16,proportion_of_all_outgoing_transactions_out_of_all_transactions_normal,normal,Transaction activity and direction,0.0202132165431976,0.5,0.25,increase,partially_controllable,0.5,0.5,O2,0.0050533041357994
+xgboost,train,17,proportion_of_all_outgoing_transactions_out_of_all_transactions_all,all,Transaction activity and direction,0.0199453737586736,0.5,0.2727272727272727,increase,partially_controllable,0.5,0.5,O2,0.0049863434396684
+xgboost,train,18,total_number_of_incoming_transactions_normal,normal,Transaction activity and direction,0.0191102940589189,2.0,4.0,decrease,controllable,1.0,0.0,O1,0.0
+xgboost,train,19,number_of_unique_incoming_addresses_normal,normal,Address interaction,0.0187396295368671,1.0,4.0,decrease,controllable,1.0,0.0,O3,0.0
+xgboost,train,20,average_number_of_outgoing_transactions_per_day_all,all,Temporal activity,0.0161877907812595,0.0010879893917004,0.0006780013157424,increase,partially_controllable,0.5,0.5,O2,0.004046947695314875
+xgboost,train,21,number_of_unique_incoming_addresses_all,all,Address interaction,0.0154020143672823,1.0,4.0,decrease,controllable,1.0,0.0,O3,0.0
+xgboost,train,22,total_amount_ever_received_normal,normal,Financial amount,0.0153013244271278,8.346428647424e+17,3.05173241e+18,decrease,one_way_controllable,0.25,0.0,O1;O4,0.0
+xgboost,train,23,average_number_of_transactions_per_day_all,all,Temporal activity,0.0152976047247648,0.0019486897215556,0.00322533114963495,decrease,partially_controllable,0.5,0.5,O1;O2,0.0038244011811912
+xgboost,train,24,maximum_amount_ever_sent_all,all,Financial amount,0.0152672892436385,5.94559e+17,2.2329317523663636e+18,decrease,one_way_controllable,0.25,0.0,O2;O4,0.0
+xgboost,train,25,shortest_interval_between_two_transactions_all,all,Temporal activity,0.0152299078181386,170.0,46.0,increase,one_way_controllable,0.25,0.0,O1;O2 [constrained_temporal],0.0
+xgboost,train,26,average_number_of_transactions_per_day_normal,normal,Temporal activity,0.0151431811973452,0.0019001713042551,0.0031311320369335,decrease,partially_controllable,0.5,0.5,O1;O2,0.0037857952993363
+xgboost,train,27,average_time_between_outgoing_transactions_normal,normal,Temporal activity,0.014800863340497,811381.9130434783,80.5,increase,partially_controllable,0.5,0.5,O2 [constrained_temporal],0.00370021583512425
+xgboost,train,28,average_amount_received_for_each_transaction_normal,normal,Financial amount,0.0120284762233495,2.9e+17,5.186816883333334e+17,decrease,partially_controllable,0.5,0.5,O1;O4,0.003007119055837375
+xgboost,train,29,average_amount_sent_for_each_transaction_normal,normal,Financial amount,0.0112273935228586,2.1115063844704006e+17,8.609692027461366e+17,decrease,partially_controllable,0.5,0.5,O2;O4,0.00280684838071465
+xgboost,train,30,longest_interval_between_two_transactions_all,all,Temporal activity,0.0112057039514184,9305684.0,442436.5,increase,one_way_controllable,0.25,1.0,O1;O2 [constrained_temporal],0.0028014259878546
+lightgbm,train,1,average_number_of_incoming_transactions_per_day_normal,normal,Temporal activity,0.0689665280287228,0.0007235665348216,0.00166809791018335,decrease,partially_controllable,0.5,0.5,O1,0.0172416320071807
+lightgbm,train,2,average_number_of_incoming_transactions_per_day_all,all,Temporal activity,0.0505723983624396,0.000747282803183,0.0018363839399354,decrease,partially_controllable,0.5,0.5,O1,0.0126430995906099
+lightgbm,train,3,time_since_first_until_last_transaction_all,all,Temporal activity,0.0427659954288233,17896226.0,823242.5,increase,one_way_controllable,0.25,1.0,O1;O2 [constrained_temporal],0.010691498857205824
+lightgbm,train,4,maximum_amount_ever_received_all,all,Financial amount,0.0399037206436813,5.504e+17,1.28611305e+18,decrease,one_way_controllable,0.25,0.0,O1;O4,0.0
+lightgbm,train,5,proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_normal,normal,Address interaction,0.0345166765949193,1.0,0.9,increase,partially_controllable,0.5,0.5,O3,0.008629169148729824
+lightgbm,train,6,average_time_between_incoming_transactions_normal,normal,Temporal activity,0.0331898020351621,15945.5,10844.20625,increase,partially_controllable,0.5,0.5,O1 [constrained_temporal],0.008297450508790525
+lightgbm,train,7,total_number_of_incoming_transactions_normal,normal,Transaction activity and direction,0.0307826527871476,2.0,4.0,decrease,controllable,1.0,0.0,O1,0.0
+lightgbm,train,8,average_time_between_incoming_transactions_all,all,Temporal activity,0.0301672530806604,87312.0,12448.259782608697,increase,partially_controllable,0.5,0.5,O1 [constrained_temporal],0.0075418132701651
+lightgbm,train,9,time_since_first_until_last_transaction_normal,normal,Temporal activity,0.0281543531427308,17422370.0,803308.5,increase,one_way_controllable,0.25,1.0,O1;O2 [constrained_temporal],0.0070385882856827
+lightgbm,train,10,minimum_amount_ever_sent_normal,normal,Financial amount,0.0257400101340356,0.0,3970894502434000.0,decrease,one_way_controllable,0.25,1.0,O2;O4,0.0064350025335089
+lightgbm,train,11,minimum_amount_ever_received_normal,normal,Financial amount,0.0245331333793656,1e+16,6160550000000000.0,increase,one_way_controllable,0.25,0.0,O1;O4,0.0
+lightgbm,train,12,proportion_of_amount_sent_by_normal_transactions_out_of_all_amount_transferred,cross_type_ratio,Amount-type ratio,0.0244893012721295,0.4990567826807334,0.4995752350620152,decrease,partially_controllable,0.5,0.5,O2;O4,0.006122325318032375
+lightgbm,train,13,proportion_of_unique_incoming_addresses_out_of_all_incoming_transactions_all,all,Address interaction,0.0243283196119294,1.0,0.8883648474430597,increase,partially_controllable,0.5,0.5,O3,0.00608207990298235
+lightgbm,train,14,average_number_of_transactions_per_day_all,all,Temporal activity,0.0237090300472154,0.0019486897215556,0.00322533114963495,decrease,partially_controllable,0.5,0.5,O1;O2,0.00592725751180385
+lightgbm,train,15,total_number_of_incoming_transactions_all,all,Transaction activity and direction,0.0214014420206827,2.0,5.0,decrease,controllable,1.0,0.0,O1,0.0
+lightgbm,train,16,proportion_of_unique_outgoing_addresses_out_of_all_outgoing_transactions_normal,normal,Address interaction,0.0211779893916818,0.75,0.758408705483324,decrease,partially_controllable,0.5,0.5,O3,0.00529449734792045
+lightgbm,train,17,proportion_of_all_outgoing_transactions_out_of_all_transactions_all,all,Transaction activity and direction,0.0205908624759872,0.5,0.2727272727272727,increase,partially_controllable,0.5,0.5,O2,0.0051477156189968
+lightgbm,train,18,proportion_of_all_outgoing_transactions_out_of_all_transactions_normal,normal,Transaction activity and direction,0.0197129439103386,0.5,0.25,increase,partially_controllable,0.5,0.5,O2,0.00492823597758465
+lightgbm,train,19,average_time_between_outgoing_transactions_all,all,Temporal activity,0.0183997789018306,893592.0,227.5,increase,partially_controllable,0.5,0.5,O2 [constrained_temporal],0.00459994472545765
+lightgbm,train,20,maximum_amount_ever_sent_all,all,Financial amount,0.0161810803177411,5.94559e+17,2.2329317523663636e+18,decrease,one_way_controllable,0.25,0.0,O2;O4,0.0
+lightgbm,train,21,number_of_unique_incoming_addresses_normal,normal,Address interaction,0.0150952210320433,1.0,4.0,decrease,controllable,1.0,0.0,O3,0.0
+lightgbm,train,22,total_number_of_transactions_all,all,Transaction activity and direction,0.0149713715515221,5.0,8.0,decrease,controllable,1.0,0.0,O1;O2,0.0
+lightgbm,train,23,total_amount_ever_received_normal,normal,Financial amount,0.0148293314916184,8.346428647424e+17,3.05173241e+18,decrease,one_way_controllable,0.25,0.0,O1;O4,0.0
+lightgbm,train,24,average_number_of_outgoing_transactions_per_day_all,all,Temporal activity,0.0132219720724849,0.0010879893917004,0.0006780013157424,increase,partially_controllable,0.5,0.5,O2,0.003305493018121225
+lightgbm,train,25,average_amount_received_for_each_transaction_normal,normal,Financial amount,0.0132165168681425,2.9e+17,5.186816883333334e+17,decrease,partially_controllable,0.5,0.5,O1;O4,0.003304129217035625
+lightgbm,train,26,shortest_interval_between_two_transactions_all,all,Temporal activity,0.0131547319446442,170.0,46.0,increase,one_way_controllable,0.25,0.0,O1;O2 [constrained_temporal],0.0
+lightgbm,train,27,average_number_of_transactions_per_day_normal,normal,Temporal activity,0.0123342189869746,0.0019001713042551,0.0031311320369335,decrease,partially_controllable,0.5,0.5,O1;O2,0.00308355474674365
+lightgbm,train,28,average_number_of_outgoing_transactions_per_day_normal,normal,Temporal activity,0.0118147662980033,0.001045933661722,0.0006580993245899501,increase,partially_controllable,0.5,0.5,O2,0.002953691574500825
+lightgbm,train,29,maximum_amount_ever_received_normal,normal,Financial amount,0.0115363501681138,5.00189e+17,1.1e+18,decrease,one_way_controllable,0.25,0.0,O1;O4,0.0
+lightgbm,train,30,average_time_between_outgoing_transactions_normal,normal,Temporal activity,0.0113160924035359,811381.9130434783,80.5,increase,partially_controllable,0.5,0.5,O2 [constrained_temporal],0.002829023100883975

@@ -1,0 +1,116 @@
+{
+  "model_id": "inductive_temporal_tsgn_graph2vec",
+  "detector_label": "Inductive Temporal-TSGN + Graph2Vec",
+  "scientific_framing": "inductive adaptation; not exact original TSGN and not DiffPool",
+  "wl_height": 3,
+  "wl_height_source": "paper",
+  "released_graph2vec_default_wl_height": 2,
+  "graph2vec_vector_size": 1024,
+  "doc2vec_mode": "dbow (dm=0)",
+  "doc2vec_dm": 0,
+  "doc2vec_window": 0,
+  "doc2vec_min_count": 5,
+  "doc2vec_epochs": 1000,
+  "doc2vec_workers": 1,
+  "doc2vec_alpha": 0.025,
+  "doc2vec_min_alpha": 0.0001,
+  "inference_epochs": 100,
+  "inference_alpha": 0.025,
+  "inference_min_alpha": 0.0001,
+  "random_seeds": {
+    "experiment": 42,
+    "tn_doc2vec": 143,
+    "temporal_tsgn_doc2vec": 244,
+    "random_forest": 1
+  },
+  "training_uses_only_training_graphs": true,
+  "clean_test_inferred_inductively": true,
+  "adversarial_test_inferred_inductively": true,
+  "test_or_adversarial_vocabulary_updates": false,
+  "adversarial_training": false,
+  "training_address_count": 8667,
+  "training_address_hash": "f9620de7b066aae16171578b8561e544df606dd2953146a6a4092be2b2ea7066",
+  "saved_train_address_hash": "f9620de7b066aae16171578b8561e544df606dd2953146a6a4092be2b2ea7066",
+  "saved_test_address_hash": "20606588136e11445892916b8232b136e63fc776cbbe6a3863645f391031cee1",
+  "split_source": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/experiments/results/clean_baselines_132/test_predictions.csv",
+  "split_matches_ml_test_predictions": true,
+  "observation_timestamp": 1781971200,
+  "observation_timestamp_source": "/Users/kamipan/Desktop/galateawang-tsgn-master-https-github-com/outputs/experiments/results/behavior_attacks_main/benign_behavior_statistics.json",
+  "pca_dimension": 1024,
+  "paper_target_pca_dimension": 1024,
+  "debug_reduced_pca": false,
+  "rf_configuration": {
+    "estimator": "RandomForestClassifier",
+    "random_state": 1,
+    "class_weight": null,
+    "param_grid": {
+      "n_estimators": [
+        20,
+        50,
+        100,
+        200
+      ]
+    },
+    "cv": 10,
+    "scoring": "default_accuracy"
+  },
+  "rf_best_params": {
+    "n_estimators": 200
+  },
+  "rf_best_cv_accuracy": 0.7017400928582275,
+  "sklearn_version": "1.6.1",
+  "gensim_version": "4.3.3",
+  "networkx_version": "2.8.5",
+  "numpy_version": "1.26.4",
+  "inference_settings": {
+    "epochs": 100,
+    "alpha": 0.025,
+    "min_alpha": 0.0001
+  },
+  "frozen_fingerprint_before_inference": {
+    "tn": {
+      "sha256": "292ce706e80e7c49f25596c39d39010cf41467de46340b3024c254d6ca66252c",
+      "vocabulary_size": 1483,
+      "document_count": 8667,
+      "corpus_count": 8667
+    },
+    "temporal_tsgn": {
+      "sha256": "c6528b1e76182bd9df9006a59f3727f7e80877044f885fff7e689168d61d6614",
+      "vocabulary_size": 16589,
+      "document_count": 8667,
+      "corpus_count": 8667
+    }
+  },
+  "frozen_fingerprint_after_clean_inference": {
+    "tn": {
+      "sha256": "292ce706e80e7c49f25596c39d39010cf41467de46340b3024c254d6ca66252c",
+      "vocabulary_size": 1483,
+      "document_count": 8667,
+      "corpus_count": 8667
+    },
+    "temporal_tsgn": {
+      "sha256": "c6528b1e76182bd9df9006a59f3727f7e80877044f885fff7e689168d61d6614",
+      "vocabulary_size": 16589,
+      "document_count": 8667,
+      "corpus_count": 8667
+    }
+  },
+  "frozen_fingerprint_after_adversarial_inference": {
+    "tn": {
+      "sha256": "292ce706e80e7c49f25596c39d39010cf41467de46340b3024c254d6ca66252c",
+      "vocabulary_size": 1483,
+      "document_count": 8667,
+      "corpus_count": 8667
+    },
+    "temporal_tsgn": {
+      "sha256": "c6528b1e76182bd9df9006a59f3727f7e80877044f885fff7e689168d61d6614",
+      "vocabulary_size": 16589,
+      "document_count": 8667,
+      "corpus_count": 8667
+    }
+  },
+  "empty_tn_training_documents": 689,
+  "empty_temporal_tsgn_training_documents": 689,
+  "unused_tabular_feature_count": 132,
+  "debug_subset": false
+}
